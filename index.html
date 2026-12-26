@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="outer">
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo"></div>
+
+            <nav class="links">
+                <a href="#home"><i class="fa-solid fa-house"></i><h5>Dashboard</h5></a>
+                <a href="#playground"><i class="fa-solid fa-gamepad"></i><h5>Playground</h5></a>
+                <a href="#quest"><i class="fa-solid fa-crosshairs"></i><h5>Quest</h5></a>
+                <a href="#armory"><i class="fa-solid fa-shield"></i><h5>Armory</h5></a>
+                <a href="#ranking"><i class="fa-solid fa-trophy"></i><h5>Rankings</h5></a>
+                <a href="#vault"><i class="fa-solid fa-lock"></i><h5>Vault</h5></a>
+                <a href="#community"><i class="fa-solid fa-users"></i><h5>Community</h5></a>
+                <a href="#shop"><i class="fa-solid fa-cart-shopping"></i><h5>Shop</h5></a>
+                <a href="#settings"><i class="fa-solid fa-gear"></i><h5>Settings</h5></a>
+            </nav>
+
+            <div class="player-level">
+                <div class="level-icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <h3>Level 23</h3>
+                <p>XP 12,450</p>
+
+                <div class="level-progress">
+                    <div class="level-fill"></div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main>
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="welcome">
+                    <h5>WELCOME BACK,</h5>
+                    <h2>Alex</h2>
+                </div>
+
+                <div class="searchbar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search games, friends, achievements...">
+                </div>
+
+                <div class="top-icons">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <i class="fa-solid fa-bell"></i>
+                    <i class="fa-solid fa-user-circle"></i>
+                </div>
+
+            </header>
+
+            <!-- DASHBOARD GRID -->
+            <div class="dashboard-grid">
+
+                <!-- HERO SECTION -->
+                <section class="hero-section">
+
+                    <div class="hero-content">
+
+                        <div class="playing">
+                            <h5 class="play-btn">NOW PLAYING</h5>
+                        </div>
+
+                        <h2>NEXUS</h2>
+                        <h2 class="front-txt"><i>FRONTIER</i></h2>
+
+                        <h3>Online Co-op Shooter</h3>
+                        <p>Unite. Fight. Conquer.</p>
+                        <p>The Frontier is calling.</p>
+
+                        <div class="hero-buttons">
+                            <div class="launch">
+                                <i class="fa-solid fa-play"></i>
+                                LAUNCH GAME
+                            </div>
+
+                            <div class="save">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- MISSION PROGRESS -->
+                <section class="mission">
+
+                    <h3>MISSION PROGRESS</h3>
+                    <p>Chapter 2</p>
+                    <h4>BREAKTHROUGH</h4>
+
+                    <div class="circle-progress">
+                        <span>72%</span>
+                    </div>
+
+                    <p><i class="fa-regular fa-clock"></i> Time Left</p>
+                    <h4>3h 15m</h4>
+
+                    <p><i class="fa-solid fa-calendar"></i> Next Reward</p>
+                    <h4>Today</h4>
+
+                </section>
+
+                <!-- MY COLLECTION -->
+                <section class="collection">
+
+                    <div class="section-heading">
+                        <h3>MY COLLECTION</h3>
+                        <span>VIEW ALL</span>
+                    </div>
+
+                    <div class="game-item">
+                        <div class="game-img game-1"></div>
+                        <div>
+                            <h4>NEXUS FRONTIER</h4>
+                            <p>Online Co-op Shooter</p>
+                        </div>
+                    </div>
+
+                    <div class="game-item">
+                        <div class="game-img game-2"></div>
+                        <div>
+                            <h4>SHADOW ORIGIN</h4>
+                            <p>Action RPG</p>
+                        </div>
+                    </div>
+
+                    <div class="game-item">
+                        <div class="game-img game-3"></div>
+                        <div>
+                            <h4>GALAXY RACER</h4>
+                            <p>Racing Game</p>
+                        </div>
+                    </div>
+
+                    <div class="game-item">
+                        <div class="game-img game-4"></div>
+                        <div>
+                            <h4>ARCANE REALM</h4>
+                            <p>Magic Adventure</p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- RECENT ACTIVITIES -->
+                <section class="activities">
+
+                    <div class="section-heading">
+                        <h3>RECENT ACTIVITIES</h3>
+                        <span>VIEW ALL</span>
+                    </div>
+
+                    <div class="cards">
+
+                        <div class="card-headshot">
+                            <i class="fa-solid fa-crosshairs"></i>
+                            <h3>HEADSHOT CHAMPION</h3>
+                            <p>Get 50 headshots</p>
+                            <h5>21 / 50</h5>
+
+                            <div class="progress">
+                                <div class="progress-headshot"></div>
+                            </div>
+                        </div>
+
+                        <div class="card-hunter">
+                            <i class="fa-solid fa-trophy"></i>
+                            <h3>LOOT HUNTER</h3>
+                            <p>Open 10 loot boxes</p>
+                            <h5>7 / 10</h5>
+
+                            <div class="progress">
+                                <div class="progress-hunter"></div>
+                            </div>
+                        </div>
+
+                        <div class="card-team">
+                            <i class="fa-solid fa-handshake"></i>
+                            <h3>TEAM PLAYER</h3>
+                            <p>Play 5 matches with friends</p>
+                            <h5>3 / 5</h5>
+
+                            <div class="progress">
+                                <div class="progress-team"></div>
+                            </div>
+                        </div>
+
+                        <div class="daily-warrior">
+                            <i class="fa-solid fa-medal"></i>
+                            <h3>DAILY WARRIOR</h3>
+                            <p>Complete daily missions</p>
+                            <h5>2 / 3</h5>
+
+                            <div class="progress">
+                                <div class="progress-warrior"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- DOWNLOADING -->
+                <section class="downloading">
+
+                    <h3>DOWNLOADING</h3>
+
+                    <div class="download-details">
+
+                        <div class="download-img"></div>
+
+                        <div class="download-info">
+                            <h4>VOID RUNNERS</h4>
+                            <p>Action Adventure</p>
+
+                            <div class="download-progress">
+                                <div></div>
+                            </div>
+
+                            <p>24.8 GB / 52.0 GB</p>
+                        </div>
+
+                        <div class="download-percent">
+                            <h3>47%</h3>
+                            <i class="fa-solid fa-pause"></i>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- RECENT ACHIEVEMENTS -->
+                
+         
+<section class="achievements">
+
+    <div class="section-heading">
+        <h3>RECENT ACHIEVEMENTS</h3>
+        <span>VIEW ALL →</span>
+    </div>
+
+    <div class="achievement-list">
+
+        <div class="achievement-card bolt">
+            <div class="achievement-icon">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>RAPID FIRE</h3>
+            <p>25 XP</p>
+        </div>
+
+        <div class="achievement-card group">
+            <div class="achievement-icon">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3>SURVIVOR</h3>
+            <p>50 XP</p>
+        </div>
+
+        <div class="achievement-card skull">
+            <div class="achievement-icon">
+                <i class="fa-solid fa-skull"></i>
+            </div>
+            <h3>TREASURE SEEKER</h3>
+            <p>75 XP</p>
+        </div>
+
+        <div class="achievement-card star">
+            <div class="achievement-icon">
+                <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+            <h3>MASTER SCOUT</h3>
+            <p>100 XP</p>
+        </div>
+
+        <div class="achievement-card crossbones">
+            <div class="achievement-icon">
+                <i class="fa-solid fa-skull-crossbones"></i>
+            </div>
+            <h3>TOP STRIKER</h3>
+            <p>50 XP</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+            </div>
+        </main>
+
+    </div>
+</div>
+
+</body>
+</html>

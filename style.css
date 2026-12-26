@@ -1,0 +1,876 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080817;
+    min-height: 100vh;
+}
+
+/*  OUTER CONTAINER */
+
+.outer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #7208b9;
+    padding: 25px;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 85vh;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    background: #080817;
+    border-radius: 20px;
+}
+
+/* SIDEBAR*/
+
+.sidebar {
+    width: 150px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.logo {
+    height: 85px;
+    width: 100%;
+    margin-bottom: 15px;
+    background-image: url("game logo.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* NAVIGATION*/
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px 5px;
+    color: #9299b5;
+    text-decoration: none;
+    border-radius: 8px;
+    
+}
+
+.links a:hover {
+    background: #241747;
+    color: #ed51f8;
+}
+
+.links a i {
+    font-size: 19px;
+}
+
+.links a h5 {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* PLAYER LEVEL */
+
+.player-level {
+    margin-top: auto;
+    border-top: 1px solid #34304f;
+    padding-top: 18px;
+    color: white;
+}
+
+.level-icon {
+    background: #a020f0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.level-icon i {
+    color: white;
+}
+
+.player-level h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.player-level p {
+    color: #b8c2d9;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.level-progress {
+    height: 7px;
+    width: 100%;
+    background: #303a53;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.level-fill {
+    width: 75%;
+    height: 100%;
+    background-color: #c32cff;
+    border-radius: 10px;
+}
+
+/*  MAIN CONTENT */
+
+main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TOPBAR*/
+
+.topbar {
+    min-height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.welcome h5 {
+    color: #b8c2d9;
+    font-size: 10px;
+}
+
+.welcome h2 {
+    color: white;
+    font-size: 21px;
+}
+
+.searchbar {
+    flex: 1;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #191638;
+    border: 1px solid #30245b;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: white;
+}
+
+.searchbar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 12px;
+}
+
+.searchbar input::placeholder {
+    color: #9299b5;
+}
+
+.top-icons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    color: white;
+    font-size: 20px;
+}
+
+/*  DASHBOARD GRID*/
+
+.dashboard-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: 1.5fr 1fr 0.75fr;
+    gap: 12px;
+}
+
+.dashboard-grid section {
+    background-color: #090e22;
+    border: 1px solid #252b48;
+    border-radius: 15px;
+    padding: 12px;
+    color: white;
+    min-width: 0;
+    min-height: 0;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    grid-column: 1 / 4;
+    grid-row: 1;
+
+    position: relative;
+    z-index: 1;
+
+    background-image: url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.play-btn {
+    color: white;
+    background: blue;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.hero-content h2 {
+    color: white;
+    font-size: 27px;
+}
+
+.front-txt {
+    color: #ed51f8 !important;
+}
+
+.hero-content h3 {
+    color: white;
+    font-size: 16px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 13px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.launch {
+    background: #6200ff;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.launch i {
+    margin-right: 5px;
+}
+
+.save {
+    background: #303b50;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* MISSION PROGRESS */
+
+.mission {
+    background-color: transparent;
+
+    grid-column: 3;
+    grid-row: 1;
+
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+}
+.mission h3,
+.downloading h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.mission p {
+    z-index: 3;
+    font-size: 11px;
+    color: #b8c2d9;
+    margin: 5px;
+    background-color: transparent;
+}
+
+.mission h4 {
+    font-size: 13px;
+    color: white;
+}
+
+.circle-progress {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    border: 8px solid #8b18ff;
+    border-left-color: #34314e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 12px auto;
+}
+
+.circle-progress span {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* MY COLLECTION */
+
+.collection {
+    grid-column: 4;
+    grid-row: 1 / 3;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.section-heading h3 {
+    font-size: 13px;
+}
+
+.section-heading span {
+    color: #e340ff;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #252b48;
+}
+
+.game-img {
+    width: 85px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+}
+
+.game-1 {
+    background-image: url("game-img 1.jpg");
+}
+
+.game-2 {
+    background-image: url("game-img 2.jpg");
+}
+
+.game-3 {
+    background-image: url("game img 3.jpg");
+}
+
+.game-4 {
+    background-image: url("game-img 4.jpg");
+}
+
+.game-item h4 {
+    font-size: 10px;
+    margin-bottom: 4px;
+}
+
+.game-item p {
+    color: #b8c2d9;
+    font-size: 9px;
+    margin-top: 3px;
+}
+
+/* RECENT ACTIVITIES */
+
+.activities {
+    grid-column: 1 / 4;
+    grid-row: 2;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+/* COMMON CARD STYLING */
+
+.card-headshot,
+.card-hunter,
+.card-team,
+.daily-warrior {
+    flex: 1;
+    min-width: 0;
+    min-height: 150px;
+    background-color: #111a30;
+    border: 1px solid #293653;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 12px rgba(40, 80, 180, 0.15);
+}
+
+/* HEADSHOT CARD */
+
+.card-headshot i {
+    color: #00e5ff;
+    font-size: 35px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 12px #00e5ff;
+}
+
+/* HUNTER CARD */
+
+.card-hunter i {
+    color: #ffbd24;
+    font-size: 35px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 12px #ffbd24;
+}
+
+/* TEAM CARD */
+
+.card-team i {
+    color: #00ff91;
+    font-size: 35px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 12px #00ff91;
+}
+
+/* DAILY WARRIOR CARD */
+
+.daily-warrior i {
+    color: #ed51f8;
+    font-size: 35px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 12px #ed51f8;
+}
+
+/* CARD HEADINGS */
+
+.cards h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.cards p {
+    font-size: 11px;
+    color: #b8c2d9;
+    margin-bottom: 8px;
+}
+
+.cards h5 {
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+/* PROGRESS BAR */
+
+.progress {
+    width: 100%;
+    height: 7px;
+    background-color: #303a53;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-headshot {
+    width: 42%;
+    height: 100%;
+    background-color: #00e5ff;
+    border-radius: 10px;
+}
+
+.progress-hunter {
+    width: 70%;
+    height: 100%;
+    background-color: #ffbd24;
+    border-radius: 10px;
+}
+
+.progress-team {
+    width: 60%;
+    height: 100%;
+    background-color: #00ff91;
+    border-radius: 10px;
+}
+
+.progress-warrior {
+    width: 60%;
+    height: 100%;
+    background-color: #ed51f8;
+    border-radius: 10px;
+}
+
+/* PLAYER PROFILE */
+
+/* .profile {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+.profile-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    border: 4px solid #c02bff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    color: white;
+    box-shadow: 0 0 15px #c02bff;
+}
+
+.player-name h2 {
+    font-size: 18px;
+}
+
+.player-name h2 i {
+    color: #bd20ff;
+    font-size: 12px;
+}
+
+.player-name p {
+    font-size: 11px;
+    color: #b8c2d9;
+    margin: 4px 0;
+}
+
+.player-name h4 {
+    font-size: 10px;
+    color: #e340ff;
+}
+
+.player-stats {
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 5px;
+}
+
+.player-stats div {
+    border-left: 1px solid #303a53;
+    padding-left: 6px;
+}
+
+.player-stats h3 {
+    font-size: 12px;
+}
+
+.player-stats p {
+    font-size: 9px;
+    color: #b8c2d9;
+    margin-top: 5px;
+} */
+
+/*  DOWNLOADING */
+
+.downloading {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+.download-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.download-img {
+    width: 100px;
+    height: 65px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background-image: url("void runner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.download-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.download-info h4 {
+    font-size: 12px;
+}
+
+.download-info p {
+    font-size: 10px;
+    color: #b8c2d9;
+    margin: 5px 0;
+}
+
+.download-progress {
+    height: 7px;
+    width: 100%;
+    background: #303a53;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.download-progress div {
+    height: 100%;
+    width: 47%;
+    background: #c32cff;
+}
+
+.download-percent {
+    text-align: center;
+    font-size: 11px;
+}
+
+/* RECENT ACHIEVEMENTS */
+
+
+.achievements {
+    grid-column: 3 / 5;
+    grid-row: 3;
+    background: #080f25;
+    border: 1px solid #202b49;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* Heading */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.section-heading h3 {
+    color: #e5eaf5;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.section-heading span {
+    color: #d500ff;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Achievement Cards */
+
+.achievement-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.achievement-card {
+    flex: 1;
+    min-width: 0;
+    background: #101a34;
+    border: 1px solid #202c4a;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 3px;
+    text-align: center;
+   
+}
+
+/* Icon Container */
+
+
+.achievement-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 7px;
+    background: transparent;
+
+    font-size: 30px;
+    filter: drop-shadow(0 0 8px currentColor);
+}
+
+/* Achievement Text */
+
+.achievement-card h3 {
+    font-size: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    white-space: nowrap;
+    margin-bottom: 3px;
+}
+
+.achievement-card p {
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Neon Cyan */
+
+.bolt {
+    color: #00eaff;
+}
+
+.bolt .achievement-icon {
+    background: rgba(0, 234, 255, 0.08);
+    box-shadow: 0 0 12px rgba(0, 234, 255, 0.3);
+}
+
+/* Neon Yellow */
+
+.group {
+    color: #ffcc00;
+}
+
+.group .achievement-icon {
+    background: rgba(255, 204, 0, 0.08);
+}
+
+/* Neon Green */
+
+.skull {
+    color: #00ff80;
+}
+
+.skull .achievement-icon {
+    background: rgba(0, 255, 128, 0.08);
+}
+
+/* Neon Purple */
+
+.star {
+    color: #d500ff;
+}
+
+.star .achievement-icon {
+    background: rgba(213, 0, 255, 0.08);
+}
+
+/* Neon Red */
+
+.crossbones {
+    color: #ff5252;
+}
+
+.crossbones .achievement-icon {
+    background: rgba(255, 82, 82, 0.08);
+}
+
+
+
+
+
+
+@media (max-width: 600px) {
+
+    .topbar {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .searchbar {
+        order: 3;
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid section {
+        grid-column: 1 !important;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card-headshot,
+    .card-hunter,
+    .card-team,
+    .daily-warrior {
+        flex-basis: 45%;
+    }
+
+    .profile-details {
+        flex-wrap: wrap;
+    }
+
+    .player-stats {
+        flex-wrap: wrap;
+        flex-basis: 100%;
+    }
+
+    .achievement-list {
+        flex-wrap: wrap;
+    }
+}
